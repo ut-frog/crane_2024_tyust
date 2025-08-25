@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "module_config.h": "c",
+        "multi_button.h": "c",
+        "shell.h": "c",
+        "my_antenna_l1.h": "c",
+        "app_config.h": "c",
+        "app_car.h": "c",
+        "app_ranging.h": "c"
+    }
+}
